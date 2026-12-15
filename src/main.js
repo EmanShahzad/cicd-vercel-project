@@ -3,7 +3,7 @@ import './style.css'
 
 document.querySelector('#app').innerHTML = `
   <div class="container">
-    <h1>CI/CD Pipeline Successfully Implemented!</h1>
+    <h1>CI/CD Pipeline Successfully Implemented YAYYYYYYYYYY!</h1>
     <p>My website is deployed automatically using:</p>
 
     <div class="cards">
